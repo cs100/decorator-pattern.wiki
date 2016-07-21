@@ -7,7 +7,7 @@ ceil(3 + 7 * 4 - 2)
 ```
 would be represented with the following tree, with the top most node being a decorator
 
-** Insert Image **
+![Equation tree for Decorator Pattern](https://github.com/cs100/lab05-decoratorPattern/blob/master/Images/decorator.png)
 
 You can see how the ceiling function simply modifies the return of the statement, and that the return value at the top would be the ceiling of the equation below. You will be in charge of building three separate decorator classes, and testing each one at different levels of your system (including when decorators have children which are other decorators). Note that it is easiest to fully test a system when it holds double values rather than integer values. You must create the following classes as decorators:
 - Ceiling (`ceil()`)
